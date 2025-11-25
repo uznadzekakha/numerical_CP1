@@ -1,0 +1,34 @@
+videos:
+  single:
+    path: "data/single_object.mp4"
+    frame_rate: 30.0
+    pixels_per_meter: 50.0
+  multi:
+    path: "data/multi_object.mp4"
+    frame_rate: 30.0
+    pixels_per_meter: 45.0
+
+processing:
+  resize_factor: 1.0
+  kernel_size: 5
+  gaussian_sigma: 1.0
+  max_frames: null
+  library_threshold: 15
+
+detection:
+  threshold_k: 1.5
+  threshold_value: null
+  dilate_iters: 1
+  erode_iters: 1
+  max_tracking_distance: 40.0
+  max_frames_lost: 5
+
+clustering:
+  single_k: 2
+  multi_k: 3
+
+outputs:
+  dir: "outputs"
+
+random_seed: 13
+
